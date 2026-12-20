@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated data
+downloads/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+
+# Editor
+.vscode/
